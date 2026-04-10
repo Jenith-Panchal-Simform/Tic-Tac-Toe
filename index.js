@@ -65,7 +65,7 @@ const checkWinner=()=>{
                     winner.innerText = "X";
                 }
     
-                // ✅ APPLY STRIKE LINE
+                // APPLY STRIKE LINE
                 const strike = document.querySelector(".strike");
                 strike.classList.add(strikeClasses[i]);
     
